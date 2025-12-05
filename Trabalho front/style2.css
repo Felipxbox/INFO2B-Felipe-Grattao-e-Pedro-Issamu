@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #27277a;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.container {
+    padding: 30px;
+}
+
+.back-btn {
+    font-size: 40px;
+    cursor: pointer;
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.imagem-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.seta {
+    font-size: 45px;
+    cursor: pointer;
+    color: white;
+    opacity: 0.8;
+    transition: 0.2s;
+}
+
+.seta:hover {
+    opacity: 1;
+}
+
+.imagem {
+    width: 550px;
+    height: 350px;
+    background: #0d0f43;
+    border-radius: 10px;
+}
+
+.desc-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.desc-area p {
+    font-size: 18px;
+    line-height: 28px;
+    max-width: 800px;
+}
+.imagem-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 40px;
+}
